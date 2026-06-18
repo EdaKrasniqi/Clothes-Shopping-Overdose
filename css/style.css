@@ -1,0 +1,636 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: white;
+  color: black;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  flex-wrap: wrap;
+}
+
+.branding {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.logo {
+  font-family: 'Plus Jakarta Sans';
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 24px;
+  background: black;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav a {
+  position: relative;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  bottom: -4px;
+  transform: translateX(-50%) scaleX(0);
+  background: black;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.nav a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+.searchline {
+  display: flex;
+  align-items: center;
+  border-bottom: 1.3px solid black;
+  max-width: 170px;
+  width: 100%;
+}
+
+.searchline input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Plus Jakarta Sans';
+  font-size: 0.9rem;
+  color: black;
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.actions button {
+  cursor: pointer;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  transition: all 0.25s ease;
+  font-family: 'Plus Jakarta Sans';
+}
+
+.login {
+  border: none;
+  background-color: black;
+  color: white;
+  padding: 0.5rem 1.3rem;
+}
+
+.signup {
+  border: 1.2px solid black; 
+  background-color: transparent;
+  color: black;
+  padding: 0.5rem 1.1rem;
+}
+
+.actions button:hover {
+  transform: translateY(-3px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: center;
+  min-height: 83vh;
+  padding: 16px 48px;
+  background: linear-gradient(132deg, white 50%, #f2f2f2 50%);
+  position: relative;
+}
+
+.mainpart h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.mainpart p {
+  color: #555555;
+  max-width: 280px;
+  line-height: 1.5;
+}
+
+.img-div img {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+  border-radius: 2rem;
+  margin-left: 59px;
+}
+
+.explore {
+  text-align: right;
+}
+
+.explore h3 {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  color: #555555;
+  margin-bottom: 0.5rem;
+}
+
+.explore p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.explore button {
+  border: 1.5px solid black;
+  background: black;
+  color: white;
+  border-radius: 90px;
+  padding: 0.7rem 1.7rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.explore button:hover {
+  background: transparent;
+  color: black;
+}
+
+.splitstyles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 80vh;
+  margin: 3rem 3rem;
+  gap: 2rem;
+}
+
+.menstyle, .womenstyle {
+  position: relative;
+  border: 1.8px solid black;
+  overflow: hidden;
+}
+
+.menstyle {
+  border-top-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+.womenstyle {
+  border-top-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+.blurwrap {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.blurwrap img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  filter: blur(2px);
+  transform: scale(1);
+  transition: all 0.6s ease;
+}
+
+.blurwrap:hover img{
+  transform: scale(1.1);
+  filter: blur(0);
+}
+.blurwrap:hover p{
+  opacity: 1;
+  transform: translateY(-240px);
+}
+.blurwrap p{
+  width: 46%;
+  text-align: center;
+  opacity: 0;
+  font-size: 17px;
+  transition-property: all;
+  transition-duration: 0.3s;
+  transform-origin: ease;
+  color: white;
+  font-weight: 450;
+}
+#show2{
+  font-weight: 500;
+  font-size: 19px;
+}
+.label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Plus Jakarta Sans';
+  color: white;
+  font-weight: 700;
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  text-shadow: 0 0 12px rgba(0,0,0,0.4);
+  pointer-events: none;
+}
+.promo-video {
+  margin: 3rem;
+  text-align: center;
+}
+.promo-video h2{
+  margin-top: 75px; 
+}
+.promo-video video {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 15px;
+}
+
+.promo-video figcaption {
+  margin-top: 0.8rem;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.finalcta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1.5px solid black;
+  margin: 5rem 3rem;
+  padding: 3rem 2.5rem;
+  background: #f7f7f7;
+  border-radius: 40px;
+}
+
+.ctawords h2 {
+  font-family: 'Plus Jakarta Sans';
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 0.6rem;
+  color: black;
+}
+
+.ctawords p {
+  max-width: 400px;
+  color: #555555;
+  line-height: 1.6;
+}
+
+.ctablock {
+  display: flex;
+  align-items: center;
+}
+
+.cta-btn {
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 0.9rem 2.2rem;
+  font-size: 0.95rem;
+  font-family: 'Plus Jakarta Sans';
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: transparent;
+  color: black;
+  border: 1.5px solid black;
+  transform: translateY(-3px);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  position: relative;
+  width: 90%;
+  max-width: 320px;
+  padding: 2rem 1.5rem;
+  border: 1.5px solid black;
+  border-radius: 24px;
+  background: white;
+  text-align: center;
+}
+
+.modal-box h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.modal-box p {
+  margin-bottom: 0;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: transparent;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.footend {
+  border: 1.2px solid black;
+  margin: 4rem 3rem 2rem;
+  padding: 2rem 2.5rem;
+  border-radius: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background: #fafafa;
+}
+.fill{
+  height:auto;
+  width: 100px;
+}
+.column1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  height: fit-content
+}
+.div-foot-img img{
+  width: 110px;
+  animation-name: rotate;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: running;
+}
+.div-foot-img img:hover{
+  animation-play-state: paused;
+}
+.footbrand {
+  font-family: 'Plus Jakarta Sans';
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+}
+
+.footnav {
+  display: flex;
+  gap: 2rem;
+}
+
+.footnav a {
+  text-decoration: none;
+  color: black;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.footnav a::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  bottom: -4px;
+  transform: translateX(-50%) scaleX(0);
+  background: black;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.footnav a:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+.footcopy {
+  font-size: 0.8rem;
+  color: #555555;
+  margin-top: 0.5rem;
+}
+.img-div img{
+  animation-name: imageMove;
+  animation-duration: 1s;
+}
+/* animation for the image to slide in in the beginning */
+@keyframes imageMove {
+  from {transform: translateY(60px)}
+  to{transform: translateY(0px)}
+} 
+/* Rotation for footer logo */
+@keyframes rotate{
+  from{transform: rotate(0deg);}
+  to{transform: rotate(360deg);}
+}
+
+.slideshow{
+  margin: 100px auto;
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+}
+.slideshow::-webkit-scrollbar{
+  display: none;
+}
+.group{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  animation-name: slide;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: running;
+  padding-right: 1em;
+}
+.card{
+  flex: 0 0 5em;
+  height: 20em;
+  border-radius: 1rem;
+}
+.slideshow:hover .group{
+  animation-play-state: paused;
+}
+@keyframes slide{
+ from{translate: 0%;}
+ to{translate: -100%;}
+} 
+
+@media (max-width: 768px) {
+  header {
+    padding: 1.5rem 2rem;
+    position: relative;
+  }
+
+  .branding {
+    flex: 1;
+  }
+
+  .hamburger {
+    display: flex;
+    position: absolute;
+    right: 2rem;
+    top: 2rem;
+  }
+
+  .nav, .searchline,  .actions {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.5rem 2rem;
+    background: #fafafa;
+    border-top: 2px solid #e0e0e0;
+    margin-top: 1rem;
+  }
+
+  .searchline {
+    max-width: 100%;
+    padding-bottom: 0.5rem;
+  }
+
+  .actions {
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+  }
+
+  #menu-toggle:checked ~ .nav,
+  #menu-toggle:checked ~ .searchline,
+  #menu-toggle:checked ~ .actions {
+    display: flex;
+  }
+  header:has(#menu-toggle:checked) .hamburger span:nth-child(1) {
+    transform: rotate(45deg) translateY(10px) translateX(12px);
+  }
+  header:has(#menu-toggle:checked) .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  header:has(#menu-toggle:checked) .hamburger span:nth-child(3) {
+    transform: rotate(-45deg);
+  }
+
+
+  .nav a {
+    font-size: 1.1rem;
+    padding: 0.5rem 0;
+  }
+
+  .actions button {
+    width: 200px;
+    padding: 0.7rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2rem 1.5rem;
+  }
+  .mainpart p{
+    margin-left: 145px;
+  }
+
+  .img-div img {
+    margin: 1.5rem 0 0 0;
+    width: 100%;
+    max-height: 400px;
+  }
+
+  .explore {
+    margin-top: 15px;
+    text-align: center;
+  }
+
+  .splitstyles {
+    grid-template-columns: 1fr;
+    margin: 2rem 1rem;
+  }
+
+  .menstyle, .womenstyle {
+    height: 400px;
+  }
+
+  .finalcta {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .ctablock {
+    justify-content: center;
+  }
+
+  .footnav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .footend {
+    margin: 2rem 1rem;
+  }}
+
+@media (max-width: 480px) {
+  .mainpart h2 {
+    font-size: 2rem;
+  }
+  .ctawords h2 {
+    font-size: 1.5rem;
+  }
+  .blurwrap img{
+    object-position: center top;
+    height: 100%;
+  }
+  .actions button {
+    padding: 0.4rem 1rem;
+    font-size: 0.7rem;
+  }
+  .mainpart p{
+    margin-left: 0px;
+  }
+}
